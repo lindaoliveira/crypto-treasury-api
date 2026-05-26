@@ -1,0 +1,32 @@
+[
+  {
+    "Symbol": "BTC",
+    "Price": 7583296000000,
+    "Timestamp": "2026-05-26T23:08:19.4806142Z",
+    "Source": "Binance"
+  },
+  {
+    "Symbol": "ETH",
+    "Price": 207173000000,
+    "Timestamp": "2026-05-26T23:08:19.7731184Z",
+    "Source": "Binance"
+  },
+  {
+    "Symbol": "BNB",
+    "Price": 65635000000,
+    "Timestamp": "2026-05-26T23:08:20.0643485Z",
+    "Source": "Binance"
+  },
+  {
+    "Symbol": "ADA",
+    "Price": 24050000,
+    "Timestamp": "2026-05-26T23:08:20.3586682Z",
+    "Source": "Binance"
+  },
+  {
+    "Symbol": "SOL",
+    "Price": 8375000000,
+    "Timestamp": "2026-05-26T23:08:20.6564778Z",
+    "Source": "Binance"
+  }
+]
